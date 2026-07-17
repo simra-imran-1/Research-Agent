@@ -1,0 +1,5 @@
+langgraph>=1.0.0
+langchain-core>=1.0.0
+langchain-ollama>=1.0.0
+tavily-python>=0.7.0
+python-dotenv>=1.0.0
